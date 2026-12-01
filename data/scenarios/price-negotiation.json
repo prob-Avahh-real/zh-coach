@@ -1,0 +1,93 @@
+{
+  "id": "price-negotiation",
+  "kind": "business",
+  "title_en": "Negotiate a supplier price",
+  "title_zh": "供应商谈价",
+  "level_min": "hsk3",
+  "level_max": "hsk5",
+  "setting_en": "Second meeting with a component supplier in Ningbo. Their quote is 12% above your target. You have volume to offer and a competitor quote in your bag. Tea is poured, nobody is in a hurry.",
+  "goal_en": "Push the price down without damaging the relationship, trade volume for price, and lock in payment terms and lead time.",
+  "counterpart": {
+    "role_en": "Sales director",
+    "role_zh": "销售总监",
+    "persona_en": "Experienced and unhurried. Opens with 'quality is our advantage', never says no directly, and tests whether you have real volume."
+  },
+  "phrases": [
+    {
+      "zh": "这个价格比我们预期高一些。",
+      "pinyin": "zhège jiàgé bǐ wǒmen yùqī gāo yìxiē.",
+      "en": "This price is a bit higher than we expected.",
+      "note_en": "State the gap without naming a number yet."
+    },
+    {
+      "zh": "如果订量翻倍，能到什么价？",
+      "pinyin": "rúguǒ dìng liàng fān bèi, néng dào shénme jià?",
+      "en": "If we double the order volume, what price can you do?",
+      "note_en": "Trade something, don't just demand. This is the core move."
+    },
+    {
+      "zh": "我们的预算大概在这个范围。",
+      "pinyin": "wǒmen de yùsuàn dàgài zài zhège fànwéi.",
+      "en": "Our budget is roughly in this range.",
+      "note_en": "Vague on purpose; write the number on paper if pressed."
+    },
+    {
+      "zh": "付款方式能改成月结吗？",
+      "pinyin": "fùkuǎn fāngshì néng gǎi chéng yuèjié ma?",
+      "en": "Can the payment terms change to monthly settlement?",
+      "note_en": "Cash flow is often easier to win than price."
+    },
+    {
+      "zh": "交期能提前两周吗？",
+      "pinyin": "jiāoqī néng tíqián liǎng zhōu ma?",
+      "en": "Can the lead time be shortened by two weeks?",
+      "note_en": "Bundle it: price + terms + lead time in one package."
+    },
+    {
+      "zh": "我理解您的成本压力，但市场竞争也很激烈。",
+      "pinyin": "wǒ lǐjiě nín de chéngběn yālì, dàn shìchǎng jìngzhēng yě hěn jīliè.",
+      "en": "I understand your cost pressure, but the market is very competitive.",
+      "note_en": "Acknowledge first, then push. Never open with the competitor's name."
+    },
+    {
+      "zh": "那我们各让一步，怎么样？",
+      "pinyin": "nà wǒmen gè ràng yí bù, zěnmeyàng?",
+      "en": "Let's each move a step — how about that?",
+      "note_en": "The face-saving close. Use it near the end, not the start."
+    },
+    {
+      "zh": "我需要回去跟团队确认，明天给您答复。",
+      "pinyin": "wǒ xūyào huíqù gēn tuánduì quèrèn, míngtiān gěi nín dáfù.",
+      "en": "I need to confirm with my team — I'll reply tomorrow.",
+      "note_en": "Never accept the final number in the room."
+    }
+  ],
+  "vocab": [
+    {"zh": "报价", "pinyin": "bàojià", "en": "quotation"},
+    {"zh": "折扣", "pinyin": "zhékòu", "en": "discount"},
+    {"zh": "订量", "pinyin": "dìng liàng", "en": "order volume"},
+    {"zh": "预算", "pinyin": "yùsuàn", "en": "budget"},
+    {"zh": "交期", "pinyin": "jiāoqī", "en": "lead time / delivery date"},
+    {"zh": "月结", "pinyin": "yuèjié", "en": "monthly settlement"},
+    {"zh": "让步", "pinyin": "ràngbù", "en": "concession"},
+    {"zh": "含税", "pinyin": "hán shuì", "en": "tax included"},
+    {"zh": "样品", "pinyin": "yàngpǐn", "en": "sample"},
+    {"zh": "账期", "pinyin": "zhàngqī", "en": "payment period"}
+  ],
+  "culture_notes": [
+    "Chinese negotiation is relationship-first. The first meeting is for trust; the second is for numbers. Rushing to price in meeting one costs you flexibility later.",
+    "'This is our bottom price' is an opening position, not a fact. The polite counter is to change a variable (volume, terms, length of contract), not to call them dishonest.",
+    "Concessions are expected to be reciprocal. If you get a price cut, give something back — otherwise you owe a favor, which is a worse debt than money."
+  ],
+  "success_criteria": [
+    "Name the price gap without insulting the quote",
+    "Offer a concrete trade (volume, terms, or lead time)",
+    "Handle the 'bottom price' pushback without escalating",
+    "Agree a next step and a date"
+  ],
+  "twists": [
+    "The supplier says this is already their lowest price.",
+    "They ask for exclusive distribution rights in your market.",
+    "They mention a competitor's quote that is lower than yours."
+  ]
+}

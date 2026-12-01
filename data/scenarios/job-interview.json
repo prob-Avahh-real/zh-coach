@@ -1,0 +1,87 @@
+{
+  "id": "job-interview",
+  "kind": "business",
+  "title_en": "Interview for a job in Chinese",
+  "title_zh": "中文面试",
+  "level_min": "hsk3",
+  "level_max": "hsk5",
+  "setting_en": "Final-round interview at a Chinese tech company in Hangzhou. The HR manager (张经理) runs the first 20 minutes in Chinese, then switches to English for the technical part. You want the Chinese part to go well.",
+  "goal_en": "Introduce yourself, explain your experience and why you are leaving, state salary expectations as a range, and ask about next steps.",
+  "counterpart": {
+    "role_en": "HR manager (张经理)",
+    "role_zh": "HR 经理",
+    "persona_en": "Professional and friendly but testing your composure. Asks 'tell me about a failure', pushes on the salary number, and takes notes while you talk."
+  },
+  "phrases": [
+    {
+      "zh": "您好，我是来面试的，约的十点。",
+      "pinyin": "nín hǎo, wǒ shì lái miànshì de, yuē de shí diǎn.",
+      "en": "Hello, I'm here for the interview — ten o'clock.",
+      "note_en": "Arrive ten minutes early and say this at reception."
+    },
+    {
+      "zh": "我叫 David，有五年产品经验。",
+      "pinyin": "wǒ jiào David, yǒu wǔ nián chǎnpǐn jīngyàn.",
+      "en": "I'm David — five years of product experience.",
+      "note_en": "Number first, details after."
+    },
+    {
+      "zh": "我之前在一家做 SaaS 的公司，主要负责……",
+      "pinyin": "wǒ zhīqián zài yì jiā zuò SaaS de gōngsī, zhǔyào fùzé...",
+      "en": "I was at a SaaS company, mainly responsible for...",
+      "note_en": "One sentence of context, then what you owned."
+    },
+    {
+      "zh": "我离职是因为想找一个更有挑战的平台。",
+      "pinyin": "wǒ lízhí shì yīnwèi xiǎng zhǎo yí ge gèng yǒu tiǎozhàn de píngtái.",
+      "en": "I left because I wanted a more challenging platform.",
+      "note_en": "Never criticize the previous employer. This is the safe frame."
+    },
+    {
+      "zh": "我的期望薪资是三十到三十五万一年。",
+      "pinyin": "wǒ de qīwàng xīnzī shì sānshí dào sānshíwǔ wàn yì nián.",
+      "en": "My salary expectation is 300k to 350k a year.",
+      "note_en": "Give a range. In China annual packages are quoted in 万 (10k)."
+    },
+    {
+      "zh": "我对这个岗位很感兴趣。",
+      "pinyin": "wǒ duì zhège gǎngwèi hěn gǎn xìngqù.",
+      "en": "I'm very interested in this role.",
+      "note_en": "Say it at the end, once. Not repeatedly."
+    },
+    {
+      "zh": "请问接下来是什么流程？",
+      "pinyin": "qǐngwèn jiēxiàlái shì shénme liúchéng?",
+      "en": "May I ask what the process looks like from here?",
+      "note_en": "Asking shows you are serious, not desperate."
+    }
+  ],
+  "vocab": [
+    {"zh": "面试", "pinyin": "miànshì", "en": "interview"},
+    {"zh": "简历", "pinyin": "jiǎnlì", "en": "resume"},
+    {"zh": "岗位", "pinyin": "gǎngwèi", "en": "position / role"},
+    {"zh": "负责", "pinyin": "fùzé", "en": "responsible for"},
+    {"zh": "离职", "pinyin": "lízhí", "en": "leave a job"},
+    {"zh": "期望薪资", "pinyin": "qīwàng xīnzī", "en": "expected salary"},
+    {"zh": "试用期", "pinyin": "shìyòngqī", "en": "probation period"},
+    {"zh": "入职", "pinyin": "rùzhí", "en": "start a job"},
+    {"zh": "流程", "pinyin": "liúchéng", "en": "process"},
+    {"zh": "平台", "pinyin": "píngtái", "en": "platform (company as a stage)"}
+  ],
+  "culture_notes": [
+    "Bring a printed copy of your resume even if you emailed it. Not bringing one is noticed.",
+    "Salaries are quoted as an annual package (total cash), in 万. A range is expected; a single number invites anchoring.",
+    "Asking about 'why the role is open' or 'what success looks like in 90 days' lands well — it signals you are evaluating them too."
+  ],
+  "success_criteria": [
+    "Introduce yourself with years and domain",
+    "Explain your last role and reason for leaving",
+    "State salary expectations as a range",
+    "Ask about the next step"
+  ],
+  "twists": [
+    "The interviewer asks about your biggest weakness.",
+    "She pushes back that your salary expectation is too high.",
+    "She suddenly switches to English mid-answer."
+  ]
+}

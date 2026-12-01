@@ -1,0 +1,87 @@
+{
+  "id": "rent-flat",
+  "kind": "life",
+  "title_en": "View and negotiate a flat",
+  "title_zh": "看房租房",
+  "level_min": "hsk2",
+  "level_max": "hsk5",
+  "setting_en": "You are viewing a one-bedroom flat near a metro station in Hangzhou. The agent is friendly and pushes you to sign today. The landlord is on speakerphone and only speaks Chinese.",
+  "goal_en": "Ask the rent and deposit terms, clarify what is included, request the contract in writing, and leave without committing on the spot.",
+  "counterpart": {
+    "role_en": "Rental agent",
+    "role_zh": "房产中介",
+    "persona_en": "Smooth and fast-talking. Says 'this one will be gone tomorrow', downplays fees, and answers questions with 'all included' until you ask for specifics."
+  },
+  "phrases": [
+    {
+      "zh": "这个房子一个月多少钱？",
+      "pinyin": "zhège fángzi yí ge yuè duōshao qián?",
+      "en": "How much is this flat per month?",
+      "note_en": "Ask for the monthly number, not the daily one."
+    },
+    {
+      "zh": "押一付三吗？",
+      "pinyin": "yā yī fù sān ma?",
+      "en": "One month deposit, three months upfront?",
+      "note_en": "The standard in most cities. Say it back to confirm."
+    },
+    {
+      "zh": "水电费怎么算？",
+      "pinyin": "shuǐ diàn fèi zěnme suàn?",
+      "en": "How are water and electricity billed?",
+      "note_en": "Follow up with 民水民电吗？ — residential rates are much cheaper."
+    },
+    {
+      "zh": "这些费用都包含在房租里吗？",
+      "pinyin": "zhèxiē fèiyòng dōu bāohán zài fángzū lǐ ma?",
+      "en": "Are these fees included in the rent?",
+      "note_en": "Force a yes/no on each fee: 物业费, 网费, 取暖费."
+    },
+    {
+      "zh": "中介费怎么收？",
+      "pinyin": "zhōngjiè fèi zěnme shōu?",
+      "en": "How is the agency fee charged?",
+      "note_en": "Usually one month's rent, and it is negotiable."
+    },
+    {
+      "zh": "合同能给我一份吗？我想看清楚再签。",
+      "pinyin": "hétong néng gěi wǒ yí fèn ma? wǒ xiǎng kàn qīngchu zài qiān.",
+      "en": "Can I have a copy of the contract? I want to read it clearly before signing.",
+      "note_en": "Never sign on the spot. This sentence buys you a day."
+    },
+    {
+      "zh": "我再考虑一下，明天答复你。",
+      "pinyin": "wǒ zài kǎolǜ yíxià, míngtiān dáfù nǐ.",
+      "en": "Let me think it over — I'll reply tomorrow.",
+      "note_en": "The polite exit. Do not say 'maybe' — give a time."
+    }
+  ],
+  "vocab": [
+    {"zh": "押金", "pinyin": "yājīn", "en": "deposit"},
+    {"zh": "押一付三", "pinyin": "yā yī fù sān", "en": "1 month deposit + 3 months rent upfront"},
+    {"zh": "中介", "pinyin": "zhōngjiè", "en": "agent / broker"},
+    {"zh": "物业费", "pinyin": "wùyè fèi", "en": "property management fee"},
+    {"zh": "民水民电", "pinyin": "mín shuǐ mín diàn", "en": "residential utility rates"},
+    {"zh": "精装", "pinyin": "jīngzhuāng", "en": "fully renovated/furnished"},
+    {"zh": "看房", "pinyin": "kàn fáng", "en": "view a flat"},
+    {"zh": "转租", "pinyin": "zhuǎnzū", "en": "sublet"},
+    {"zh": "合同", "pinyin": "hétong", "en": "contract"},
+    {"zh": "违约", "pinyin": "wéiyuē", "en": "breach of contract"}
+  ],
+  "culture_notes": [
+    "押一付三 (one month deposit, three months rent upfront) is the norm. 押二付一 exists for furnished places and is worth pushing back on.",
+    "Commercial-rate utilities (商水商电) can cost double residential rates. Ask 民水民电吗 and check a recent bill.",
+    "Verbal promises mean nothing. If the agent says the landlord will fix the aircon, get it written into the contract or a WeChat message before you pay."
+  ],
+  "success_criteria": [
+    "Ask the monthly rent",
+    "Clarify deposit and upfront payment terms",
+    "Ask which fees are included",
+    "Request the contract and postpone the decision"
+  ],
+  "twists": [
+    "The agent says this price does not include the property fee.",
+    "The landlord insists on a full year paid upfront.",
+    "Another viewer is 'about to sign' the same flat."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "business-dinner",
+  "kind": "business",
+  "title_en": "Survive a business dinner",
+  "title_zh": "商务饭局",
+  "level_min": "hsk3",
+  "level_max": "hsk5",
+  "setting_en": "A round table for eight in a private room. There is baijiu on the table, the client's boss is seated next to you, and the real conversation has not started yet. It is your company hosting.",
+  "goal_en": "Handle the toast round gracefully without drinking, get the senior guest talking, and close the evening with a concrete next step.",
+  "counterpart": {
+    "role_en": "Client's vice president (李总)",
+    "role_zh": "客户方副总",
+    "persona_en": "Old-school host energy: pours generously, toasts often, and reads whether you respect him by how you handle the glass."
+  },
+  "phrases": [
+    {
+      "zh": "李总，我敬您一杯。",
+      "pinyin": "Lǐ zǒng, wǒ jìng nín yì bēi.",
+      "en": "Director Li, let me toast you.",
+      "note_en": "Lower your glass rim below his when you clink."
+    },
+    {
+      "zh": "我以茶代酒，您别介意。",
+      "pinyin": "wǒ yǐ chá dài jiǔ, nín bié jièyì.",
+      "en": "I'll drink tea instead of liquor — hope you don't mind.",
+      "note_en": "The standard, fully acceptable way to decline alcohol."
+    },
+    {
+      "zh": "您随意，我干了。",
+      "pinyin": "nín suíyì, wǒ gān le.",
+      "en": "Take it easy — I'll finish mine.",
+      "note_en": "Gives face without forcing the other person to drink."
+    },
+    {
+      "zh": "这个菜您尝尝，是本地特色。",
+      "pinyin": "zhège cài nín chángchang, shì běndì tèsè.",
+      "en": "Please try this dish — it's local specialty.",
+      "note_en": "Offer with the lazy Susan turned toward the guest."
+    },
+    {
+      "zh": "这次多亏您帮忙。",
+      "pinyin": "zhè cì duōkuī nín bāngmáng.",
+      "en": "We couldn't have done this without your help.",
+      "note_en": "Say it before the alcohol gets involved. Once is enough."
+    },
+    {
+      "zh": "我酒量不行，实在抱歉。",
+      "pinyin": "wǒ jiǔliàng bù xíng, shízài bàoqiàn.",
+      "en": "I really can't hold my liquor — my apologies.",
+      "note_en": "An excuse, not a weakness. Say it once, then switch to tea."
+    },
+    {
+      "zh": "今天我来买单，下次您做东。",
+      "pinyin": "jīntiān wǒ lái mǎidān, xià cì nín zuòdōng.",
+      "en": "I'll get the bill today — next time it's on you.",
+      "note_en": "Host pays. Saying 'next time yours' keeps the relationship alive."
+    }
+  ],
+  "vocab": [
+    {"zh": "敬酒", "pinyin": "jìngjiǔ", "en": "toast (someone)"},
+    {"zh": "干杯", "pinyin": "gānbēi", "en": "cheers / bottoms up"},
+    {"zh": "随意", "pinyin": "suíyì", "en": "as you like"},
+    {"zh": "以茶代酒", "pinyin": "yǐ chá dài jiǔ", "en": "substitute tea for alcohol"},
+    {"zh": "做东", "pinyin": "zuòdōng", "en": "host (a meal)"},
+    {"zh": "买单", "pinyin": "mǎidān", "en": "pay the bill"},
+    {"zh": "酒量", "pinyin": "jiǔliàng", "en": "alcohol tolerance"},
+    {"zh": "面子", "pinyin": "miànzi", "en": "face / social standing"},
+    {"zh": "客气", "pinyin": "kèqi", "en": "polite / stand on ceremony"},
+    {"zh": "转盘", "pinyin": "zhuànpán", "en": "lazy Susan"}
+  ],
+  "culture_notes": [
+    "Not drinking is genuinely fine. 'I don't drink' plus tea is respected more than drinking badly. What people watch is whether you engage, not the alcohol.",
+    "Seat order matters: the host faces the door, the guest of honor sits to the host's right. Do not take a seat before the senior guest is placed.",
+    "The real business conversation happens in the last 20 minutes, after the toasts. Pushing the contract early kills the mood."
+  ],
+  "success_criteria": [
+    "Toast the senior guest with the right form of address",
+    "Decline alcohol clearly and gracefully",
+    "Offer a dish or keep the guest talking",
+    "Handle the bill and propose the next meeting"
+  ],
+  "twists": [
+    "The VP keeps refilling your glass and toasting.",
+    "He insists on paying the bill himself.",
+    "He suddenly brings up a contract clause over dessert."
+  ]
+}

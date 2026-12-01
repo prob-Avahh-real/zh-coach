@@ -1,0 +1,93 @@
+{
+  "id": "client-call",
+  "kind": "business",
+  "title_en": "Call a client with bad news",
+  "title_zh": "给客户打电话",
+  "level_min": "hsk3",
+  "level_max": "hsk5",
+  "setting_en": "Your shipment will be two weeks late. The client's manager (李经理) is waiting for a call, and she is already under pressure from her own boss. You need to keep the account.",
+  "goal_en": "Open the call politely, deliver the delay with a fix attached, absorb the frustration without arguing, and commit to written confirmation today.",
+  "counterpart": {
+    "role_en": "Client manager (李经理)",
+    "role_zh": "客户经理",
+    "persona_en": "Direct and stressed. Interrupts, asks 'why didn't you tell me earlier', and calms down only when given a concrete plan with dates."
+  },
+  "phrases": [
+    {
+      "zh": "李经理您好，我是 David。现在方便说话吗？",
+      "pinyin": "Lǐ jīnglǐ nín hǎo, wǒ shì David. xiànzài fāngbiàn shuōhuà ma?",
+      "en": "Hello Ms. Li, this is David. Is now a good time to talk?",
+      "note_en": "Never launch into bad news without checking the timing."
+    },
+    {
+      "zh": "有个情况我得先跟您说清楚。",
+      "pinyin": "yǒu ge qíngkuàng wǒ děi xiān gēn nín shuō qīngchu.",
+      "en": "There's a situation I need to be upfront with you about.",
+      "note_en": "Signal the bad news instead of burying it."
+    },
+    {
+      "zh": "交期要推迟两周，这是我们的问题。",
+      "pinyin": "jiāoqī yào tuīchí liǎng zhōu, zhè shì wǒmen de wèntí.",
+      "en": "The delivery will slip by two weeks — that's on us.",
+      "note_en": "Own it in one sentence. No excuses before the fix."
+    },
+    {
+      "zh": "我理解您的顾虑。",
+      "pinyin": "wǒ lǐjiě nín de gùlǜ.",
+      "en": "I understand your concern.",
+      "note_en": "The standard de-escalation line. Say it before defending anything."
+    },
+    {
+      "zh": "我们有两个方案，您看哪个更合适？",
+      "pinyin": "wǒmen yǒu liǎng ge fāng'àn, nín kàn nǎge gèng héshì?",
+      "en": "We have two options — which works better for you?",
+      "note_en": "Offer choices; it returns a sense of control."
+    },
+    {
+      "zh": "我今天下班前给您书面确认。",
+      "pinyin": "wǒ jīntiān xiàbān qián gěi nín shūmiàn quèrèn.",
+      "en": "I'll confirm it in writing before end of day.",
+      "note_en": "书面 = in writing. Vague promises make it worse."
+    },
+    {
+      "zh": "如果有变化，我提前跟您说。",
+      "pinyin": "rúguǒ yǒu biànhuà, wǒ tíqián gēn nín shuō.",
+      "en": "If anything changes, I'll tell you in advance.",
+      "note_en": "This is what actually rebuilds trust after a delay."
+    },
+    {
+      "zh": "好的，那不耽误您时间了。",
+      "pinyin": "hǎo de, nà bù dānwu nín shíjiān le.",
+      "en": "Alright, I won't take up more of your time.",
+      "note_en": "End the call yourself; don't linger after the resolution."
+    }
+  ],
+  "vocab": [
+    {"zh": "经理", "pinyin": "jīnglǐ", "en": "manager"},
+    {"zh": "方案", "pinyin": "fāng'àn", "en": "plan / proposal"},
+    {"zh": "顾虑", "pinyin": "gùlǜ", "en": "concern"},
+    {"zh": "推迟", "pinyin": "tuīchí", "en": "postpone / delay"},
+    {"zh": "书面", "pinyin": "shūmiàn", "en": "in writing"},
+    {"zh": "下班前", "pinyin": "xiàbān qián", "en": "before end of workday"},
+    {"zh": "耽误", "pinyin": "dānwu", "en": "hold up / delay someone"},
+    {"zh": "售后", "pinyin": "shòuhòu", "en": "after-sales"},
+    {"zh": "补偿", "pinyin": "bǔcháng", "en": "compensation"},
+    {"zh": "信任", "pinyin": "xìnrèn", "en": "trust"}
+  ],
+  "culture_notes": [
+    "Bad news travels badly in Chinese business culture; the relationship is damaged more by late disclosure than by the delay itself. Call first, then email.",
+    "'I understand your concern' (我理解您的顾虑) buys you a hearing. Jumping to explanations reads as making excuses.",
+    "Written confirmation carries weight. A WeChat message with dates is often treated as binding, so do not send optimistic dates you cannot hold."
+  ],
+  "success_criteria": [
+    "Check whether it is a good time to talk",
+    "State the delay and own it",
+    "Offer a concrete fix with dates",
+    "Commit to written confirmation the same day"
+  ],
+  "twists": [
+    "She says she is in a meeting and asks you to be quick.",
+    "She adds a new requirement on the spot.",
+    "She complains that last month's delivery was also late."
+  ]
+}

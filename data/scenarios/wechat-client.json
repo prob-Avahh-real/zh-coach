@@ -1,0 +1,87 @@
+{
+  "id": "wechat-client",
+  "kind": "business",
+  "title_en": "Work a client conversation on WeChat",
+  "title_zh": "微信跟进客户",
+  "level_min": "hsk2",
+  "level_max": "hsk4",
+  "setting_en": "You met a client's procurement lead (王总) at a trade show. You have her WeChat now. She has not replied to your last message for two hours, and it is 8pm.",
+  "goal_en": "Send a professional first message, propose a specific meeting time, confirm receipt of documents, and follow up without being pushy.",
+  "counterpart": {
+    "role_en": "Procurement director (王总)",
+    "role_zh": "采购总监",
+    "persona_en": "Busy, reads messages on her phone, replies with two or three characters. Sends one 60-second voice message when she is walking. Appreciates brevity."
+  },
+  "phrases": [
+    {
+      "zh": "王总您好，我是 ABC 公司的 David，展会上见过。",
+      "pinyin": "Wáng zǒng nín hǎo, wǒ shì ABC gōngsī de David, zhǎnhuì shang jiàn guo.",
+      "en": "Hello Ms. Wang, this is David from ABC — we met at the trade show.",
+      "note_en": "Surname + 总 is the default for a business contact. Self-identify every time."
+    },
+    {
+      "zh": "资料我发您邮箱了，请查收。",
+      "pinyin": "zīliào wǒ fā nín yóuxiāng le, qǐng cháchá.",
+      "en": "I've emailed you the materials — please check when you have a moment.",
+      "note_en": "查收 is the fixed phrase. Do not ask 'did you see it' immediately."
+    },
+    {
+      "zh": "您看周三下午方便吗？",
+      "pinyin": "nín kàn zhōusān xiàwǔ fāngbiàn ma?",
+      "en": "Would Wednesday afternoon work for you?",
+      "note_en": "Offer a specific slot; open-ended questions die on WeChat."
+    },
+    {
+      "zh": "收到，谢谢！",
+      "pinyin": "shōudào, xièxie!",
+      "en": "Received, thanks!",
+      "note_en": "The shortest acceptable acknowledgment. Silence reads as ignoring."
+    },
+    {
+      "zh": "我这边跟进一下，明天给您回复。",
+      "pinyin": "wǒ zhèbiān gēnjìn yíxià, míngtiān gěi nín huífù.",
+      "en": "I'll follow up on my side and get back to you tomorrow.",
+      "note_en": "Always end with a time commitment."
+    },
+    {
+      "zh": "不好意思，这么晚打扰您。",
+      "pinyin": "bù hǎoyìsi, zhème wǎn dǎrǎo nín.",
+      "en": "Sorry to bother you so late.",
+      "note_en": "Required if you message after 8pm. Better: don't message after 9pm."
+    },
+    {
+      "zh": "您方便语音吗？我打给您。",
+      "pinyin": "nín fāngbiàn yǔyīn ma? wǒ dǎ gěi nín.",
+      "en": "Is now a good time for a call? I'll call you.",
+      "note_en": "Ask before calling. Never cold-call a Chinese business contact."
+    }
+  ],
+  "vocab": [
+    {"zh": "总", "pinyin": "zǒng", "en": "director/GM (title suffix)"},
+    {"zh": "方便", "pinyin": "fāngbiàn", "en": "convenient"},
+    {"zh": "查收", "pinyin": "cháchá", "en": "check and receive"},
+    {"zh": "跟进", "pinyin": "gēnjìn", "en": "follow up"},
+    {"zh": "打扰", "pinyin": "dǎrǎo", "en": "bother/disturb"},
+    {"zh": "回复", "pinyin": "huífù", "en": "reply"},
+    {"zh": "附件", "pinyin": "fùjiàn", "en": "attachment"},
+    {"zh": "语音", "pinyin": "yǔyīn", "en": "voice message"},
+    {"zh": "安排", "pinyin": "ānpái", "en": "arrange"},
+    {"zh": "确认", "pinyin": "quèrèn", "en": "confirm"}
+  ],
+  "culture_notes": [
+    "王总 means 'Director Wang' — surname plus title. Using her full name or 'Ms. Wang' in Chinese business chat sounds distant or foreign.",
+    "Voice messages are normal and often long. If you cannot listen, reply in text; do not ignore the message.",
+    "Work messages after 9pm are intrusive even if the person replies. Schedule-send in the morning if it can wait."
+  ],
+  "success_criteria": [
+    "Use an appropriate form of address",
+    "Introduce yourself and the context",
+    "Propose a specific time",
+    "Acknowledge and commit to a follow-up"
+  ],
+  "twists": [
+    "She does not reply for two hours.",
+    "She sends a 60-second voice message instead of text.",
+    "She asks for the proposal by the end of today."
+  ]
+}

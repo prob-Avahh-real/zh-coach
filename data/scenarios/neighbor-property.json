@@ -1,0 +1,87 @@
+{
+  "id": "neighbor-property",
+  "kind": "life",
+  "title_en": "Deal with the property office",
+  "title_zh": "找物业办事",
+  "level_min": "hsk2",
+  "level_max": "hsk4",
+  "setting_en": "You moved into a rented flat two weeks ago. The upstairs neighbors are loud after 11pm and your kitchen pipe is leaking. You go down to the property management office (物业) in the lobby.",
+  "goal_en": "Introduce yourself with your building and flat number, report two problems, agree a repair visit, and find out who pays.",
+  "counterpart": {
+    "role_en": "Property manager",
+    "role_zh": "物业前台",
+    "persona_en": "Bureaucratic but helpful. Wants your building number, flat number, and phone number before doing anything. Deflects responsibility to the landlord when it suits."
+  },
+  "phrases": [
+    {
+      "zh": "你好，我是新搬来的，住 12 栋 1203。",
+      "pinyin": "nǐ hǎo, wǒ shì xīn bān lái de, zhù shí'èr dòng yāo èr líng sān.",
+      "en": "Hi, I just moved in — building 12, flat 1203.",
+      "note_en": "Building + flat number first. Nothing happens without it."
+    },
+    {
+      "zh": "楼上晚上很吵，能帮忙说一下吗？",
+      "pinyin": "lóushàng wǎnshang hěn chǎo, néng bāngmáng shuō yíxià ma?",
+      "en": "Upstairs is very noisy at night — could you have a word with them?",
+      "note_en": "Go through 物业 instead of knocking on the door yourself."
+    },
+    {
+      "zh": "我家厨房水管漏水了。",
+      "pinyin": "wǒ jiā chúfáng shuǐguǎn lòushuǐ le.",
+      "en": "The kitchen pipe in my flat is leaking.",
+      "note_en": "漏水 is the word to know. Point at photos on your phone."
+    },
+    {
+      "zh": "师傅什么时候能来看看？",
+      "pinyin": "shīfu shénme shíhou néng lái kànkan?",
+      "en": "When can the repairman come and take a look?",
+      "note_en": "Ask for a time window, not 'soon'."
+    },
+    {
+      "zh": "这个费用是我出还是房东出？",
+      "pinyin": "zhège fèiyòng shì wǒ chū háishi fángdōng chū?",
+      "en": "Is this cost mine or the landlord's?",
+      "note_en": "Ask before the repair, not after."
+    },
+    {
+      "zh": "物业费在哪儿交？",
+      "pinyin": "wùyè fèi zài nǎr jiāo?",
+      "en": "Where do I pay the property fee?",
+      "note_en": "Often already included in rent — check your contract."
+    },
+    {
+      "zh": "能留个电话吗？有事我联系您。",
+      "pinyin": "néng liú ge diànhuà ma? yǒu shì wǒ liánxì nín.",
+      "en": "Could I have a phone number in case something comes up?",
+      "note_en": "Get a direct number; the front desk line is useless at night."
+    }
+  ],
+  "vocab": [
+    {"zh": "物业", "pinyin": "wùyè", "en": "property management"},
+    {"zh": "漏水", "pinyin": "lòushuǐ", "en": "leak"},
+    {"zh": "维修", "pinyin": "wéixiū", "en": "repair"},
+    {"zh": "报修", "pinyin": "bàoxiū", "en": "report a fault"},
+    {"zh": "噪音", "pinyin": "zàoyīn", "en": "noise"},
+    {"zh": "楼上楼下", "pinyin": "lóushàng lóuxià", "en": "upstairs and downstairs neighbors"},
+    {"zh": "垃圾分类", "pinyin": "lājī fēn lèi", "en": "waste sorting"},
+    {"zh": "门禁", "pinyin": "ménjìn", "en": "access control"},
+    {"zh": "业主", "pinyin": "yèzhǔ", "en": "owner (not tenant)"},
+    {"zh": "房东", "pinyin": "fángdōng", "en": "landlord"}
+  ],
+  "culture_notes": [
+    "Neighbors rarely confront each other directly about noise. Going through 物业 is the normal, face-saving route — and it gives you a record.",
+    "The property office distinguishes 业主 (owner) from 租户 (tenant). As a tenant you may be told 'that's the landlord's job' — ask them to call the landlord with you present.",
+    "Waste sorting (垃圾分类) is enforced in Hangzhou. Ask for the schedule; bins are locked outside collection hours in some compounds."
+  ],
+  "success_criteria": [
+    "Give your building and flat number",
+    "Report both problems clearly",
+    "Agree a specific time for the repair",
+    "Clarify who pays and get a contact"
+  ],
+  "twists": [
+    "The property office says the pipe is the landlord's responsibility.",
+    "The repairman cannot come until the day after tomorrow.",
+    "The upstairs neighbor denies making noise."
+  ]
+}

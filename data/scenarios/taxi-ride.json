@@ -1,0 +1,86 @@
+{
+  "id": "taxi-ride",
+  "kind": "life",
+  "title_en": "Take a taxi across town",
+  "title_zh": "打车去开会",
+  "level_min": "hsk1",
+  "level_max": "hsk3",
+  "setting_en": "You hail a taxi on the street in Hangzhou at 8:40am. You have a 9:30 meeting and the driver does not speak English. Traffic is heavy.",
+  "goal_en": "Tell the driver where to go, ask how long it will take, divert around traffic, and get a receipt (发票) for reimbursement.",
+  "counterpart": {
+    "role_en": "Taxi driver (师傅)",
+    "role_zh": "出租车师傅",
+    "persona_en": "Talkative local in his fifties. Wants to chat about where you are from. Proposes a detour to avoid traffic and expects you to decide fast."
+  },
+  "phrases": [
+    {
+      "zh": "师傅，去西湖文化广场。",
+      "pinyin": "shīfu, qù Xīhú Wénhuà Guǎngchǎng.",
+      "en": "Driver, to West Lake Cultural Square.",
+      "note_en": "Call any driver 师傅 — respectful and normal."
+    },
+    {
+      "zh": "大概多久能到？",
+      "pinyin": "dàgài duō jiǔ néng dào?",
+      "en": "About how long until we arrive?",
+      "note_en": "Ask before you set off, not after ten minutes."
+    },
+    {
+      "zh": "走高速还是走市区？",
+      "pinyin": "zǒu gāosù háishi zǒu shìqū?",
+      "en": "Highway or through the city?",
+      "note_en": "Shows you know the route — drivers are less likely to take you the long way."
+    },
+    {
+      "zh": "前面路口右转。",
+      "pinyin": "qiánmiàn lùkǒu yòu zhuǎn.",
+      "en": "Turn right at the next intersection.",
+      "note_en": "Give directions in short chunks; 左 left, 右 right, 直走 straight."
+    },
+    {
+      "zh": "能开快点儿吗？我赶时间。",
+      "pinyin": "néng kāi kuài diǎnr ma? wǒ gǎn shíjiān.",
+      "en": "Can you go a bit faster? I'm in a hurry.",
+      "note_en": "赶时间 = pressed for time. Say it politely with 吗."
+    },
+    {
+      "zh": "靠边停就行。",
+      "pinyin": "kào biān tíng jiù xíng.",
+      "en": "Just pull over by the side.",
+      "note_en": "Use this instead of naming an exact spot."
+    },
+    {
+      "zh": "多少钱？能开发票吗？",
+      "pinyin": "duōshao qián? néng kāi fāpiào ma?",
+      "en": "How much? Can I get a receipt?",
+      "note_en": "Ask for 发票 before you pay; drivers print it on the spot."
+    }
+  ],
+  "vocab": [
+    {"zh": "师傅", "pinyin": "shīfu", "en": "driver (polite address)"},
+    {"zh": "打表", "pinyin": "dǎbiǎo", "en": "run the meter"},
+    {"zh": "起步价", "pinyin": "qǐbùjià", "en": "flagfall / base fare"},
+    {"zh": "绕路", "pinyin": "ràolù", "en": "take a detour / long route"},
+    {"zh": "堵车", "pinyin": "dǔchē", "en": "traffic jam"},
+    {"zh": "高架", "pinyin": "gāojià", "en": "elevated road"},
+    {"zh": "发票", "pinyin": "fāpiào", "en": "official receipt"},
+    {"zh": "二维码", "pinyin": "èrwéimǎ", "en": "QR code"},
+    {"zh": "靠近", "pinyin": "kàojìn", "en": "close to / near"}
+  ],
+  "culture_notes": [
+    "With ride-hailing (滴滴), check the car plate and the driver's surname, and confirm the last four digits of your phone number. Drivers call to confirm, in Chinese.",
+    "Receipts (发票) matter: without one you cannot expense the ride. Ask before paying, because printing happens at the meter.",
+    "A driver proposing a different route is not automatically cheating — ask 为什么 (why) and compare time, not just distance."
+  ],
+  "success_criteria": [
+    "State the destination clearly",
+    "Ask how long the trip will take",
+    "React to the driver's route suggestion",
+    "Pay and ask for a receipt"
+  ],
+  "twists": [
+    "The driver says there's a jam and suggests the elevated road instead.",
+    "The meter is not running when you get in.",
+    "There are two places in town with almost the same name."
+  ]
+}

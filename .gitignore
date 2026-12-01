@@ -1,0 +1,10 @@
+# local state / venv
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# runtime state (if ZH_COACH_HOME points inside the repo)
+.state/

@@ -1,0 +1,87 @@
+{
+  "id": "market-bargain",
+  "kind": "life",
+  "title_en": "Bargain at a wet market",
+  "title_zh": "菜市场买菜砍价",
+  "level_min": "hsk1",
+  "level_max": "hsk4",
+  "setting_en": "It is 7am at a neighborhood wet market in Hangzhou. Stalls are loud, prices are quoted per jin (500g), and a little haggling is expected — especially if you buy more than one thing.",
+  "goal_en": "Buy two jin of tomatoes, get one to two yuan off per jin, and pay by QR code.",
+  "counterpart": {
+    "role_en": "Vegetable vendor",
+    "role_zh": "菜摊老板",
+    "persona_en": "Friendly but shrewd. Quotes a high first price, praises her produce, and talks fast. Warms up if you try a little Chinese and joke about the price."
+  },
+  "phrases": [
+    {
+      "zh": "老板，西红柿多少钱一斤？",
+      "pinyin": "lǎobǎn, xīhóngshì duōshao qián yì jīn?",
+      "en": "Boss, how much are tomatoes per jin?",
+      "note_en": "The standard opener at any stall. Say 老板 to get attention."
+    },
+    {
+      "zh": "太贵了，便宜点儿吧。",
+      "pinyin": "tài guì le, piányi diǎnr ba.",
+      "en": "Too expensive — make it a bit cheaper.",
+      "note_en": "Soften with 吧. Smile; this is a ritual, not a fight."
+    },
+    {
+      "zh": "我要两斤。",
+      "pinyin": "wǒ yào liǎng jīn.",
+      "en": "I want two jin.",
+      "note_en": "One jin = 500g. Two jin is about four tomatoes."
+    },
+    {
+      "zh": "七块行不行？",
+      "pinyin": "qī kuài xíng bu xíng?",
+      "en": "How about seven kuai?",
+      "note_en": "Counter with a round number one or two kuai below the quote."
+    },
+    {
+      "zh": "再送我两根葱吧。",
+      "pinyin": "zài sòng wǒ liǎng gēn cōng ba.",
+      "en": "Throw in two scallions.",
+      "note_en": "sòng = give free. Vendors often agree — it costs them almost nothing."
+    },
+    {
+      "zh": "就这些，一共多少钱？",
+      "pinyin": "jiù zhèxiē, yígòng duōshao qián?",
+      "en": "That's all — how much in total?",
+      "note_en": "Close the purchase before you get talked into more."
+    },
+    {
+      "zh": "能扫码吗？",
+      "pinyin": "néng sǎo mǎ ma?",
+      "en": "Can I scan to pay?",
+      "note_en": "Almost everywhere takes Alipay/WeChat. Cash is increasingly awkward."
+    }
+  ],
+  "vocab": [
+    {"zh": "斤", "pinyin": "jīn", "en": "500 grams (market unit)"},
+    {"zh": "块", "pinyin": "kuài", "en": "yuan (colloquial)"},
+    {"zh": "便宜", "pinyin": "piányi", "en": "cheap"},
+    {"zh": "贵", "pinyin": "guì", "en": "expensive"},
+    {"zh": "新鲜", "pinyin": "xīnxiān", "en": "fresh"},
+    {"zh": "称", "pinyin": "chēng", "en": "to weigh"},
+    {"zh": "扫码", "pinyin": "sǎo mǎ", "en": "scan a QR code"},
+    {"zh": "塑料袋", "pinyin": "sùliàodài", "en": "plastic bag"},
+    {"zh": "零钱", "pinyin": "língqián", "en": "small change"},
+    {"zh": "找钱", "pinyin": "zhǎoqián", "en": "give change"}
+  ],
+  "culture_notes": [
+    "A jin is 500g, not a pound. Vendors quote per jin, so 'eight kuai' means 16 yuan per kilo.",
+    "Haggling is normal at wet markets but the margin is thin: one or two yuan per jin is a realistic ask. Asking for half price insults the vendor.",
+    "The freshest produce is before 8am. By evening the same stall discounts heavily — that is when the real bargains are."
+  ],
+  "success_criteria": [
+    "Ask the price per jin",
+    "State the quantity you want",
+    "Try at least one bargaining move",
+    "Confirm the total and pay"
+  ],
+  "twists": [
+    "The vendor quotes eight kuai a jin — two more than the going rate.",
+    "After weighing, the scale shows half a jin more than you asked for.",
+    "The vendor refuses to discount but offers free scallions instead."
+  ]
+}

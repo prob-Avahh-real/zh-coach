@@ -1,0 +1,87 @@
+{
+  "id": "meeting-intro",
+  "kind": "business",
+  "title_en": "Open a meeting with a Chinese team",
+  "title_zh": "会议开场介绍",
+  "level_min": "hsk2",
+  "level_max": "hsk5",
+  "setting_en": "You join a partner's weekly meeting in Hangzhou as the foreign lead for the project. Eight people in the room, one conference camera, no agenda circulated. You are the last to introduce yourself.",
+  "goal_en": "Introduce yourself in 30 seconds, react to the previous speaker, add one substantive point, and set a concrete follow-up.",
+  "counterpart": {
+    "role_en": "Chinese project manager (项目经理)",
+    "role_zh": "项目经理",
+    "persona_en": "Polite and formal at first, warms up quickly. Tests you by asking a detailed question in fast Chinese, then watches whether you follow."
+  },
+  "phrases": [
+    {
+      "zh": "大家好，我是 David，负责亚太区业务。",
+      "pinyin": "dàjiā hǎo, wǒ shì David, fùzé Yàtài qū yèwù.",
+      "en": "Hi everyone, I'm David — I'm responsible for the APAC business.",
+      "note_en": "Name + role in one breath. No life story."
+    },
+    {
+      "zh": "我中文还在学，请多包涵。",
+      "pinyin": "wǒ Zhōngwén hái zài xué, qǐng duō bāohan.",
+      "en": "My Chinese is still a work in progress — please bear with me.",
+      "note_en": "Buy yourself goodwill; do not apologize twice."
+    },
+    {
+      "zh": "刚才您提到的三点，我理解是……",
+      "pinyin": "gāngcái nín tí dào de sān diǎn, wǒ lǐjiě shì...",
+      "en": "The three points you just mentioned — my understanding is...",
+      "note_en": "Best single move in a Chinese meeting: play back what was said."
+    },
+    {
+      "zh": "我补充一点。",
+      "pinyin": "wǒ bǔchōng yì diǎn.",
+      "en": "Let me add one point.",
+      "note_en": "The standard, polite way to cut in."
+    },
+    {
+      "zh": "这个问题我们会后单独聊。",
+      "pinyin": "zhège wèntí wǒmen huì hòu dāndú liáo.",
+      "en": "Let's discuss this one separately after the meeting.",
+      "note_en": "Use it to park a topic without shutting anyone down."
+    },
+    {
+      "zh": "我确认一下，下周三之前给您答复。",
+      "pinyin": "wǒ quèrèn yíxià, xià zhōusān zhīqián gěi nín dáfù.",
+      "en": "Let me confirm — I'll get back to you before next Wednesday.",
+      "note_en": "Specific date beats 'as soon as possible'."
+    },
+    {
+      "zh": "时间关系，我先说到这里。",
+      "pinyin": "shíjiān guānxi, wǒ xiān shuō dào zhèlǐ.",
+      "en": "Given the time, I'll stop here.",
+      "note_en": "A graceful hand-off that signals you understand meeting etiquette."
+    }
+  ],
+  "vocab": [
+    {"zh": "负责", "pinyin": "fùzé", "en": "be responsible for"},
+    {"zh": "包涵", "pinyin": "bāohan", "en": "bear with / excuse"},
+    {"zh": "补充", "pinyin": "bǔchōng", "en": "add (a point)"},
+    {"zh": "会后", "pinyin": "huì hòu", "en": "after the meeting"},
+    {"zh": "答复", "pinyin": "dáfù", "en": "reply / response"},
+    {"zh": "议程", "pinyin": "yìchéng", "en": "agenda"},
+    {"zh": "纪要", "pinyin": "jìyào", "en": "meeting minutes"},
+    {"zh": "对接", "pinyin": "duìjiē", "en": "coordinate / interface with"},
+    {"zh": "推进", "pinyin": "tuījìn", "en": "push forward"},
+    {"zh": "卡点", "pinyin": "kǎdiǎn", "en": "blocker"}
+  ],
+  "culture_notes": [
+    "Introductions are short: name, company, role. Talking about yourself for two minutes reads as self-important.",
+    "In Chinese meetings the senior person speaks last, and silence after a proposal usually means disagreement, not agreement. Ask a direct follow-up question.",
+    "Minutes (会议纪要) are often not circulated unless someone asks. Volunteer to send them — it makes you look organized and creates a written record."
+  ],
+  "success_criteria": [
+    "Introduce yourself with name and responsibility",
+    "Respond to the previous speaker's point",
+    "Add one substantive contribution",
+    "Commit to a specific follow-up with a date"
+  ],
+  "twists": [
+    "The project manager suddenly asks you a detailed question in fast Chinese.",
+    "The meeting runs over and the chair asks you to summarize.",
+    "Someone contradicts your numbers in front of everyone."
+  ]
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#b03a2e" />
+<title>中文教练 · zh-coach</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="seal">中</span>
+    <div>
+      <h1>中文教练</h1>
+      <p class="sub">Speaking practice for real life and real work</p>
+    </div>
+  </div>
+  <button id="profile-btn" class="profile" type="button" aria-label="profile and review"></button>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home-view" class="view">
+    <div class="level-row">
+      <label for="level-select">Your level</label>
+      <select id="level-select"></select>
+      <button id="review-btn" class="ghost" type="button"></button>
+    </div>
+    <nav class="tabs" id="kind-tabs">
+      <button class="tab on" data-kind="all" type="button">All</button>
+      <button class="tab" data-kind="life" type="button">Daily life</button>
+      <button class="tab" data-kind="business" type="button">Business</button>
+    </nav>
+    <div id="scenario-list" class="cards"></div>
+    <p class="footnote">Each scenario: a briefing with phrases and culture notes, then a role-play where every sentence you say gets corrected and logged for review.</p>
+  </section>
+
+  <!-- LESSON -->
+  <section id="lesson-view" class="view" hidden>
+    <div class="lesson-head">
+      <button id="back-btn" class="ghost small" type="button">← Library</button>
+      <h2 id="lesson-title"></h2>
+      <div class="meta"><span id="lesson-level" class="pill"></span><span id="lesson-goal" class="muted"></span></div>
+      <div class="bar"><div id="goal-bar"></div></div>
+      <div id="goal-text" class="muted tiny"></div>
+    </div>
+    <div id="messages" class="messages" aria-live="polite"></div>
+    <div class="composer">
+      <div class="composer-row">
+        <button id="mic-btn" class="round" type="button" title="Speak">🎤</button>
+        <textarea id="input" rows="1" placeholder="说中文… or type in English and I'll help" autocomplete="off"></textarea>
+        <button id="send-btn" class="send" type="button">Send</button>
+      </div>
+      <div class="composer-tools">
+        <label class="toggle"><input type="checkbox" id="toggle-pinyin" checked /> Pinyin</label>
+        <label class="toggle"><input type="checkbox" id="toggle-translation" checked /> English</label>
+        <button id="hint-btn" class="ghost small" type="button">Hint</button>
+        <button id="debrief-btn" class="ghost small" type="button">End &amp; debrief</button>
+      </div>
+      <div id="status" class="status"></div>
+    </div>
+  </section>
+
+  <!-- DEBRIEF -->
+  <section id="debrief-view" class="view" hidden>
+    <button class="ghost small" id="debrief-back" type="button">← Library</button>
+    <h2>Debrief</h2>
+    <div id="debrief-body"></div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="review-view" class="view" hidden>
+    <button class="ghost small" id="review-back" type="button">← Library</button>
+    <h2>Review queue</h2>
+    <div id="review-body"></div>
+  </section>
+</main>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

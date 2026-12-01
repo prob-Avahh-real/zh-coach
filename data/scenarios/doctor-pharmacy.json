@@ -1,0 +1,87 @@
+{
+  "id": "doctor-pharmacy",
+  "kind": "life",
+  "title_en": "See a doctor and fill a prescription",
+  "title_zh": "看病买药",
+  "level_min": "hsk2",
+  "level_max": "hsk4",
+  "setting_en": "You have had a sore throat and a low fever for two days. It is a weekday morning at a public hospital. Registration is on the first floor, the consultation room is on the third.",
+  "goal_en": "Register, describe your symptoms and duration, flag an allergy, understand the dosage, and ask for a sick note.",
+  "counterpart": {
+    "role_en": "Doctor (内科医生)",
+    "role_zh": "内科医生",
+    "persona_en": "Fast, kind but overworked. Asks closed questions, types while you talk, and expects you to state the main problem in one sentence."
+  },
+  "phrases": [
+    {
+      "zh": "我嗓子疼，有点发烧。",
+      "pinyin": "wǒ sǎngzi téng, yǒudiǎn fāshāo.",
+      "en": "My throat hurts and I have a slight fever.",
+      "note_en": "Lead with the main symptom. Details come after."
+    },
+    {
+      "zh": "已经两天了。",
+      "pinyin": "yǐjīng liǎng tiān le.",
+      "en": "It's been two days.",
+      "note_en": "Duration is the second thing every doctor asks."
+    },
+    {
+      "zh": "我对青霉素过敏。",
+      "pinyin": "wǒ duì qīngméisù guòmǐn.",
+      "en": "I'm allergic to penicillin.",
+      "note_en": "Say this before they prescribe, every single time."
+    },
+    {
+      "zh": "这个药怎么吃？一天几次？",
+      "pinyin": "zhège yào zěnme chī? yì tiān jǐ cì?",
+      "en": "How do I take this medicine? How many times a day?",
+      "note_en": "Also ask 饭前还是饭后 — before or after meals."
+    },
+    {
+      "zh": "需要验血吗？",
+      "pinyin": "xūyào yàn xuè ma?",
+      "en": "Do I need a blood test?",
+      "note_en": "Blood tests are routine; knowing the word avoids surprises."
+    },
+    {
+      "zh": "我想开个病假条。",
+      "pinyin": "wǒ xiǎng kāi ge bìngjiàtiáo.",
+      "en": "I'd like a sick note for my employer.",
+      "note_en": "Ask explicitly — it is not offered by default."
+    },
+    {
+      "zh": "需要复诊吗？",
+      "pinyin": "xūyào fùzhěn ma?",
+      "en": "Do I need a follow-up visit?",
+      "note_en": "复诊 usually requires registering again."
+    }
+  ],
+  "vocab": [
+    {"zh": "挂号", "pinyin": "guàhào", "en": "register (at a hospital)"},
+    {"zh": "内科", "pinyin": "nèikē", "en": "internal medicine"},
+    {"zh": "发烧", "pinyin": "fāshāo", "en": "to have a fever"},
+    {"zh": "嗓子", "pinyin": "sǎngzi", "en": "throat"},
+    {"zh": "过敏", "pinyin": "guòmǐn", "en": "allergic"},
+    {"zh": "处方", "pinyin": "chǔfāng", "en": "prescription"},
+    {"zh": "医保", "pinyin": "yībǎo", "en": "medical insurance"},
+    {"zh": "病假条", "pinyin": "bìngjiàtiáo", "en": "sick note"},
+    {"zh": "急诊", "pinyin": "jízhěn", "en": "emergency department"},
+    {"zh": "复查", "pinyin": "fùchá", "en": "follow-up exam"}
+  ],
+  "culture_notes": [
+    "Hospitals run on registration (挂号) first: you register for a department, then wait for your number. Without it you cannot see a doctor.",
+    "Antibiotics need a prescription. A pharmacy will refuse to sell them without one, and this is enforced more than foreigners expect.",
+    "Bring your passport — public hospital registration and insurance both need ID. Foreigners without local insurance pay out of pocket and keep receipts."
+  ],
+  "success_criteria": [
+    "Describe the main symptom and how long it has lasted",
+    "State an allergy before treatment",
+    "Ask how to take the medication",
+    "Request a sick note or ask about follow-up"
+  ],
+  "twists": [
+    "The doctor says a blood test is needed before prescribing.",
+    "The pharmacy says the prescribed drug is out of stock.",
+    "Registration requires a local ID card you do not have."
+  ]
+}

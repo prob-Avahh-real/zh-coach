@@ -1,0 +1,10 @@
+{
+  "name": "zh-coach-web",
+  "private": true,
+  "type": "module",
+  "description": "Front-end modules for zh-coach (served statically; tests run on node:test).",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check web/core.js && node --check web/app.js"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "delivery-call",
+  "kind": "life",
+  "title_en": "Fix a delivery that went wrong",
+  "title_zh": "快递外卖出问题",
+  "level_min": "hsk1",
+  "level_max": "hsk3",
+  "setting_en": "Your package shows as 'delivered' but you never got it. Meanwhile your lunch delivery is 40 minutes late and missing a dish. You are calling customer service — the menu is a phone tree and the agent speaks fast.",
+  "goal_en": "Report the missing package with its tracking number, get it redirected, then complain about the late food order and ask for a refund or credit.",
+  "counterpart": {
+    "role_en": "Customer service agent",
+    "role_zh": "客服",
+    "persona_en": "Scripted and polite. Repeats the same line until you give a specific request. Speeds up when you hesitate."
+  },
+  "phrases": [
+    {
+      "zh": "你好，我的快递显示签收了，但我没收到。",
+      "pinyin": "nǐ hǎo, wǒ de kuàidì xiǎnshì qiānshōu le, dàn wǒ méi shōudào.",
+      "en": "Hi, my package shows as delivered, but I never received it.",
+      "note_en": "The core complaint sentence. Reuse it for any 'delivered but missing' case."
+    },
+    {
+      "zh": "单号是 SF1234567。",
+      "pinyin": "dānhào shì SF yāo èr sān sì wǔ liù qī.",
+      "en": "The tracking number is SF1234567.",
+      "note_en": "Read digits one by one. 1 is often said 幺 (yāo) on the phone."
+    },
+    {
+      "zh": "我不在家，能放快递柜吗？",
+      "pinyin": "wǒ bú zài jiā, néng fàng kuàidì guì ma?",
+      "en": "I'm not home — can you leave it in the parcel locker?",
+      "note_en": "Smart lockers and 驿站 are the default anyway; say it to be sure."
+    },
+    {
+      "zh": "能改到明天下午送吗？",
+      "pinyin": "néng gǎi dào míngtiān xiàwǔ sòng ma?",
+      "en": "Can it be rescheduled for tomorrow afternoon?",
+      "note_en": "Give a specific window — vague requests get ignored."
+    },
+    {
+      "zh": "外卖超时四十分钟了，菜还少了一个。",
+      "pinyin": "wàimài chāoshí sìshí fēnzhōng le, cài hái shǎo le yí ge.",
+      "en": "The delivery is forty minutes late and one dish is missing.",
+      "note_en": "State delay + what is wrong, in one line."
+    },
+    {
+      "zh": "我要申请退款。",
+      "pinyin": "wǒ yào shēnqǐng tuìkuǎn.",
+      "en": "I want to apply for a refund.",
+      "note_en": "申请 = apply; the app usually has a refund button too."
+    },
+    {
+      "zh": "麻烦您帮我查一下，谢谢。",
+      "pinyin": "máfan nín bāng wǒ chá yíxià, xièxie.",
+      "en": "Could you check for me, thanks.",
+      "note_en": "麻烦您 softens any request. Use it liberally on the phone."
+    }
+  ],
+  "vocab": [
+    {"zh": "快递", "pinyin": "kuàidì", "en": "parcel / courier delivery"},
+    {"zh": "单号", "pinyin": "dānhào", "en": "tracking number"},
+    {"zh": "快递柜", "pinyin": "kuàidì guì", "en": "parcel locker"},
+    {"zh": "驿站", "pinyin": "yìzhàn", "en": "parcel pickup station"},
+    {"zh": "签收", "pinyin": "qiānshōu", "en": "sign for / mark as delivered"},
+    {"zh": "派送", "pinyin": "pàisòng", "en": "out for delivery"},
+    {"zh": "超时", "pinyin": "chāoshí", "en": "overtime / late"},
+    {"zh": "投诉", "pinyin": "tóusù", "en": "complain"},
+    {"zh": "退款", "pinyin": "tuìkuǎn", "en": "refund"},
+    {"zh": "补送", "pinyin": "bǔ sòng", "en": "redeliver"}
+  ],
+  "culture_notes": [
+    "Couriers routinely mark packages as delivered when they drop them at a locker or pickup station without calling. The package is usually not lost — check the station first.",
+    "Complaining in-app gets a faster, documented response than calling. Phone calls are for urgent redelivery.",
+    "Speaking slowly and repeating the tracking number digit by digit is normal. Agents are used to it and will wait."
+  ],
+  "success_criteria": [
+    "State the problem in one sentence",
+    "Provide the tracking number",
+    "Propose a concrete fix (locker, new time, refund)",
+    "Confirm what will happen next"
+  ],
+  "twists": [
+    "The agent says the package was already signed for by 'the front desk'.",
+    "The courier claims your address is outside the delivery area.",
+    "The food order is missing a dish and the app says it was delivered."
+  ]
+}

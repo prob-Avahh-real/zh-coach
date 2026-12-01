@@ -1,0 +1,93 @@
+{
+  "id": "haircut",
+  "kind": "life",
+  "title_en": "Get a haircut without regret",
+  "title_zh": "理发店剪头发",
+  "level_min": "hsk1",
+  "level_max": "hsk3",
+  "setting_en": "A small neighborhood barbershop. No appointment, one chair free. The barber is friendly and starts recommending a perm before you sit down.",
+  "goal_en": "Describe the cut you want using length references, stop the barber from going too short, decline the upsell, and confirm the price.",
+  "counterpart": {
+    "role_en": "Barber",
+    "role_zh": "理发师",
+    "persona_en": "Chatty and quick with the clippers. Interprets 'a little shorter' generously and pushes a perm or a membership card."
+  },
+  "phrases": [
+    {
+      "zh": "我想剪头发，不洗不吹。",
+      "pinyin": "wǒ xiǎng jiǎn tóufa, bù xǐ bù chuī.",
+      "en": "I want a haircut — no wash, no blow-dry.",
+      "note_en": "Skipping the wash cuts the price and the time."
+    },
+    {
+      "zh": "两边短一点，上面留长。",
+      "pinyin": "liǎngbiān duǎn yìdiǎn, shàngmiàn liú cháng.",
+      "en": "Short on the sides, keep the top long.",
+      "note_en": "The most useful haircut sentence there is."
+    },
+    {
+      "zh": "后面推上去。",
+      "pinyin": "hòumiàn tuī shàngqu.",
+      "en": "Fade the back up.",
+      "note_en": "推 = use clippers. 推光 means shaved to the skin."
+    },
+    {
+      "zh": "别剪太短，就修一下。",
+      "pinyin": "bié jiǎn tài duǎn, jiù xiū yíxià.",
+      "en": "Don't cut it too short — just trim it.",
+      "note_en": "Say it twice if needed; 'a little' often becomes a lot."
+    },
+    {
+      "zh": "打薄一点，不要剪短。",
+      "pinyin": "dǎ báo yìdiǎn, bú yào jiǎn duǎn.",
+      "en": "Thin it out a bit, don't shorten it.",
+      "note_en": "打薄 removes bulk without changing length."
+    },
+    {
+      "zh": "这样就行，谢谢。",
+      "pinyin": "zhèyàng jiù xíng, xièxie.",
+      "en": "That's fine like this, thanks.",
+      "note_en": "Use it to stop mid-cut."
+    },
+    {
+      "zh": "不用办卡，就剪一次。",
+      "pinyin": "bú yòng bàn kǎ, jiù jiǎn yí cì.",
+      "en": "No membership card — just one haircut.",
+      "note_en": "Declining directly is not rude; they hear it all day."
+    },
+    {
+      "zh": "多少钱？含洗头吗？",
+      "pinyin": "duōshao qián? hán xǐ tóu ma?",
+      "en": "How much? Does that include the wash?",
+      "note_en": "Confirm before the scissors start."
+    }
+  ],
+  "vocab": [
+    {"zh": "剪头", "pinyin": "jiǎn tóu", "en": "cut hair"},
+    {"zh": "推子", "pinyin": "tuīzi", "en": "clippers"},
+    {"zh": "打薄", "pinyin": "dǎ báo", "en": "thin out"},
+    {"zh": "刘海", "pinyin": "liúhǎi", "en": "bangs"},
+    {"zh": "分头", "pinyin": "fēntóu", "en": "parted hair"},
+    {"zh": "板寸", "pinyin": "bǎncùn", "en": "buzz cut"},
+    {"zh": "修面", "pinyin": "xiūmiàn", "en": "shave/trim beard"},
+    {"zh": "洗剪吹", "pinyin": "xǐ jiǎn chuī", "en": "wash, cut, blow-dry package"},
+    {"zh": "办卡", "pinyin": "bàn kǎ", "en": "buy a membership card"},
+    {"zh": "会员", "pinyin": "huìyuán", "en": "member"}
+  ],
+  "culture_notes": [
+    "Prices are usually posted as 洗剪吹 (wash + cut + blow-dry). Asking for 不洗不吹 can drop the price by a third — but some shops refuse.",
+    "Hand gestures beat vocabulary: hold your fingers apart to show centimeters. 'A little shorter' without a reference is how foreigners end up with a buzz cut.",
+    "Barbershops push membership cards hard because that is where the profit is. A flat 不用，谢谢 is enough; no explanation needed."
+  ],
+  "success_criteria": [
+    "State what cut you want with a length reference",
+    "Stop the barber from cutting too short",
+    "Decline the upsell",
+    "Confirm the final price"
+  ],
+  "twists": [
+    "The barber suggests a perm halfway through.",
+    "The bill is higher than the posted price because it included a wash.",
+    "The barber keeps pushing a membership card."
+  ]
+}

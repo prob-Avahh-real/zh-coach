@@ -1,0 +1,93 @@
+{
+  "id": "restaurant-order",
+  "kind": "life",
+  "title_en": "Order dinner at a local restaurant",
+  "title_zh": "餐厅点餐",
+  "level_min": "hsk1",
+  "level_max": "hsk4",
+  "setting_en": "A busy Sichuan-style restaurant on a Friday night. There is a queue, the menu is a QR code, and the waiter is moving fast. You are with one colleague who does not speak Chinese.",
+  "goal_en": "Get a table for two, order one dish with the right spice level and no cilantro, add rice, and pay — separately if possible.",
+  "counterpart": {
+    "role_en": "Waiter",
+    "role_zh": "服务员",
+    "persona_en": "Efficient, slightly impatient, polite if you are decisive. Answers in short sentences and disappears before you finish asking."
+  },
+  "phrases": [
+    {
+      "zh": "两位，有位置吗？",
+      "pinyin": "liǎng wèi, yǒu wèizhi ma?",
+      "en": "Two people — do you have a table?",
+      "note_en": "Count people with 位 in restaurants, not 个."
+    },
+    {
+      "zh": "这个辣不辣？",
+      "pinyin": "zhège là bu là?",
+      "en": "Is this one spicy?",
+      "note_en": "The A-not-A pattern; the most useful question in China."
+    },
+    {
+      "zh": "我不要香菜。",
+      "pinyin": "wǒ bú yào xiāngcài.",
+      "en": "No cilantro for me.",
+      "note_en": "Say it before ordering, not after the dish arrives."
+    },
+    {
+      "zh": "来一份宫保鸡丁，微辣。",
+      "pinyin": "lái yí fèn gōngbǎo jīdīng, wēi là.",
+      "en": "One kung pao chicken, mildly spicy.",
+      "note_en": "来一份 is how you order. 微辣 = mild, 中辣 = medium, 特辣 = extra hot."
+    },
+    {
+      "zh": "再来两碗米饭。",
+      "pinyin": "zài lái liǎng wǎn mǐfàn.",
+      "en": "Two bowls of rice as well.",
+      "note_en": "Rice is ordered separately and charged per bowl."
+    },
+    {
+      "zh": "服务员，买单！",
+      "pinyin": "fúwùyuán, mǎidān!",
+      "en": "Waiter, the bill please!",
+      "note_en": "Calling out is normal. 结账 also works."
+    },
+    {
+      "zh": "可以分开付吗？",
+      "pinyin": "kěyǐ fēnkāi fù ma?",
+      "en": "Can we pay separately?",
+      "note_en": "Ask before they bring the card reader."
+    },
+    {
+      "zh": "能打包吗？",
+      "pinyin": "néng dǎbāo ma?",
+      "en": "Can I get this boxed up?",
+      "note_en": "Boxes are free; wasting food is the bigger faux pas."
+    }
+  ],
+  "vocab": [
+    {"zh": "菜单", "pinyin": "càidān", "en": "menu"},
+    {"zh": "香菜", "pinyin": "xiāngcài", "en": "cilantro"},
+    {"zh": "微辣", "pinyin": "wēi là", "en": "mildly spicy"},
+    {"zh": "中辣", "pinyin": "zhōng là", "en": "medium spicy"},
+    {"zh": "忌口", "pinyin": "jìkǒu", "en": "dietary restrictions"},
+    {"zh": "打包", "pinyin": "dǎbāo", "en": "to box up / take away"},
+    {"zh": "米饭", "pinyin": "mǐfàn", "en": "steamed rice"},
+    {"zh": "买单", "pinyin": "mǎidān", "en": "pay the bill"},
+    {"zh": "发票", "pinyin": "fāpiào", "en": "official receipt (for reimbursement)"},
+    {"zh": "茶位费", "pinyin": "chá wèi fèi", "en": "per-person tea/seat charge"}
+  ],
+  "culture_notes": [
+    "'Not spicy' in Sichuan still includes peppercorn and chili oil. If you truly cannot handle heat, ask 不辣，一点辣椒都不要 (not spicy, no chili at all).",
+    "Rice is not included and not automatically brought. Order it explicitly, per person.",
+    "Many restaurants add a per-person tea/seat charge (茶位费) and sometimes a wet-towel fee. It is normal, not a scam."
+  ],
+  "success_criteria": [
+    "Ask for a table for two",
+    "Order one dish while stating spice level or a dietary restriction",
+    "Add rice or another side",
+    "Ask for the bill and choose how to pay"
+  ],
+  "twists": [
+    "The waiter says the kung pao chicken is sold out tonight.",
+    "A different dish arrives than the one you ordered.",
+    "The bill has one extra dish on it."
+  ]
+}
