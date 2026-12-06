@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Conversational Mandarin coach for foreigners: teach, role-play, correct, review."
 readme = "README.md"
 requires-python = ">=3.11"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "skat" }]
 dependencies = []
 
