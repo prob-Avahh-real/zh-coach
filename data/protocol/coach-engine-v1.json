@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "coach-engine/v1",
+  "title": "CoachEngine lesson protocol v1",
+  "description": "Scene briefing, role-play, structured line correction, and SRS review. zh-coach keeps zh/pinyin/en; other coaches may send target/reading/gloss aliases.",
+  "phases": ["idle", "briefing", "roleplay", "debrief", "review"],
+  "line": {
+    "v1": ["zh", "pinyin", "en"],
+    "aliases": {"zh": "target", "pinyin": "reading", "en": "gloss"}
+  },
+  "correction": {
+    "required": ["type", "your", "better_zh", "better_pinyin", "why_en"],
+    "types": ["praise", "grammar", "tone", "word_choice", "register", "naturalness", "language"]
+  },
+  "tools": ["record_mistake", "mark_goal"],
+  "eval_dimensions": ["correction", "tone", "hallucination"],
+  "speech": {
+    "tts_service": "brynn-tts",
+    "synthesize": "POST /synthesize",
+    "health": "GET /health",
+    "request": ["text", "engine", "language", "sample_rate"],
+    "forbidden_destinations": ["womenSci", "kepu-video", "video-audiobook"]
+  }
+}

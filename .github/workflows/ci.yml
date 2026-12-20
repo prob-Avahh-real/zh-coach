@@ -19,6 +19,8 @@ jobs:
           python -m pip install -e ".[dev]"
       - name: Python tests
         run: python -m pytest -q
+      - name: Offline dialogue eval
+        run: python -m coach_engine.eval
       - uses: actions/setup-node@v4
         with:
           node-version: "20"

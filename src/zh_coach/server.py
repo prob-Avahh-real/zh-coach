@@ -15,6 +15,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
+from coach_engine.speech import SpeechError
+
 from .coach import Coach, CoachError
 from .llm import LLMError
 
@@ -43,7 +45,15 @@ class Handler(BaseHTTPRequestHandler):
         path = urlparse(self.path).path
         try:
             if path == "/api/health":
-                return self._json({"ok": True, "model": self.coach.settings.model})
+                speech = getattr(self.coach, "speech", None)
+                speech_health = speech.health() if speech is not None else {"status": "unconfigured"}
+                return self._json(
+                    {
+                        "ok": True,
+                        "model": self.coach.settings.model,
+                        "speech": speech_health,
+                    }
+                )
             if path == "/api/scenarios":
                 return self._json(self.coach.catalog())
             if path == "/api/levels":
@@ -79,9 +89,30 @@ class Handler(BaseHTTPRequestHandler):
                 out = self.coach.review_answer(
                     str(body.get("card_id", "")), str(body.get("text", ""))
                 )
+            elif path == "/api/speech/synthesize":
+                audio = self.coach.speak(
+                    str(body.get("text", "")),
+                    language=str(body.get("language") or "zh"),
+                    engine=str(body.get("engine") or self.coach.settings.tts_engine),
+                    sample_rate=int(body.get("sample_rate") or 16000),
+                )
+                self.send_response(200)
+                self.send_header("Content-Type", "audio/wav")
+                self.send_header("Content-Length", str(len(audio.wav)))
+                self.send_header("X-Audio-Duration-Ms", str(audio.duration_ms))
+                self.send_header("X-Audio-Sample-Rate", str(audio.sample_rate))
+                self.send_header("X-Audio-Engine", audio.engine)
+                self.end_headers()
+                self.wfile.write(audio.wav)
+                return
             else:
                 return self._error(HTTPStatus.NOT_FOUND, "not_found", f"no route {path}")
             return self._json(out)
+        except SpeechError as exc:
+            status = HTTPStatus.SERVICE_UNAVAILABLE
+            if exc.kind in {"invalid_request", "bad_url", "forbidden_destination"}:
+                status = HTTPStatus.BAD_REQUEST
+            return self._error(status, f"speech_{exc.kind}", str(exc))
         except CoachError as exc:
             status = HTTPStatus.BAD_REQUEST
             if exc.kind == "unknown_session":
