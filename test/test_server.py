@@ -105,6 +105,12 @@ def test_empty_turn_is_400(server):
     assert body["error"]["kind"] in {"unknown_session", "empty_input"}
 
 
+def test_speech_unconfigured_is_503(server):
+    code, body = post_error(f"{server}/api/speech/synthesize", {"text": "你好"})
+    assert code == 503
+    assert body["error"]["kind"] == "speech_speech_unavailable"
+
+
 def test_static_traversal_blocked(server):
     with pytest.raises(urllib.error.HTTPError) as info:
         urllib.request.urlopen(f"{server}/../pyproject.toml", timeout=5)

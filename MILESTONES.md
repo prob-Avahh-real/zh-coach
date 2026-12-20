@@ -13,6 +13,12 @@
 - [x] CLI：doctor / scenarios / teach / lesson / say / debrief / review / answer / serve
 - [x] Web：移动优先、拼音/英文开关、语音朗读与跟读、复习队列
 
+## M1.5 · CoachEngine 内核（Wave 1）
+- [x] 抽离 briefing → role-play → 逐句纠错 → SRS 状态机（`coach_engine`）
+- [x] zh-coach 退化为中文产品薄壳
+- [x] 离线对话评测集：纠错准确率、语气得体度、幻觉率
+- [x] 语音插件口对齐 brynn-tts `POST /synthesize`（默认不调用）
+
 ## M2 · Beta（进行中）
 - [x] 自适应难度（连续出错降级 / 连续正确升级，≥2 轮才动）
 - [x] 英文输入兜底：给中文模板而不是扣分

@@ -16,8 +16,9 @@ The value is server-side (correction, judging, scheduling), not an offline UI. R
 
 ## Layering rules
 
-- `coach.py` is the only orchestrator. `server.py` and `cli.py` adapt; they must not copy policy.
-- `llm.py` is the only network boundary. `store.py` is the only disk boundary. Nothing else calls `urlopen` or writes files.
+- `coach_engine.engine.CoachEngine` is the only orchestrator (briefing → role-play → correction → SRS). `zh_coach.coach.Coach` is a thin Mandarin adapter. `server.py` and `cli.py` adapt; they must not copy policy.
+- `llm.py` is the only LLM network boundary. Speech uses the CoachEngine plugin port (`coach_engine.speech`) and may call brynn-tts `POST /synthesize` only when `ZH_COACH_TTS_URL` is set. `store.py` is the only disk boundary. Nothing else writes files.
+- The speech plugin must not call womenSci, kepu-video, or video-audiobook.
 - Every model output passes through `schema.py`. Missing required field -> one repair attempt -> `CoachError(kind="model_output")` with an excerpt. Never treat bad output as success.
 - Level differences live in `levels.py`. Do not write `if level == "hsk1"` in prompts or JS.
 - Adding a UI type or scenario = adding data/policy. Changing the pipeline requires updating `test_coach.py` and `test_schema.py` in the same commit.
@@ -29,6 +30,7 @@ The value is server-side (correction, judging, scheduling), not an offline UI. R
 |---|---|
 | prompt / schema | `pytest` + `scripts/live_smoke.py` (read the real output) |
 | srs / scheduling | `test_srs.py` + `test_coach.py::test_review_flow` |
+| kernel / eval / speech | `test_engine.py` + `test_eval.py` + `test_speech.py` + `python -m coach_engine.eval` |
 | front-end rendering | `npm test` + open the page in a browser and check `hidden`/`offsetHeight` **and** a screenshot — `innerText` still returns text for `display:none` elements |
 | new scenario | library validation in `test_scenario.py` + `zh-coach scenarios` |
 

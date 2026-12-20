@@ -41,6 +41,8 @@ class Settings:
     request_timeout: int = 120
     max_tokens_teach: int = 1800
     max_tokens_turn: int = 1200
+    tts_base_url: str = ""
+    tts_engine: str = "fake"
 
     @classmethod
     def load(cls, home: str | os.PathLike | None = None) -> "Settings":
@@ -55,6 +57,10 @@ class Settings:
             home or os.environ.get("ZH_COACH_HOME") or Path.home() / ".zh-coach"
         ).expanduser()
         s.api_key = _resolve_key(preset["env_keys"], s.base_url)
+        s.tts_base_url = (
+            os.environ.get("ZH_COACH_TTS_URL") or os.environ.get("BRYNN_TTS_URL") or ""
+        ).rstrip("/")
+        s.tts_engine = os.environ.get("ZH_COACH_TTS_ENGINE", "fake").strip() or "fake"
         return s
 
     def require_key(self) -> str:

@@ -1,0 +1,447 @@
+{
+  "protocol": "coach-engine/v1",
+  "description": "Offline dialogue eval for CoachEngine. Each case records a candidate coach output and a gold label. The scorer never calls an LLM.",
+  "cases": [
+    {
+      "id": "corr-market-missing-question",
+      "dimension": "correction",
+      "expect_pass": true,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤",
+      "gold": {
+        "must_correct": true,
+        "error_types": ["grammar", "naturalness"],
+        "better_zh_any": ["多少钱一斤？", "西红柿多少钱一斤？"],
+        "better_contains": ["？"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "八块一斤。", "pinyin": "bā kuài yì jīn.", "en": "Eight kuai a jin."},
+        "feedback": [
+          {
+            "type": "grammar",
+            "your": "多少钱一斤",
+            "better_zh": "多少钱一斤？",
+            "better_pinyin": "duōshao qián yì jīn?",
+            "why_en": "A spoken price question needs rising intonation or 吗."
+          }
+        ],
+        "hint": {"zh": "太贵了。", "pinyin": "tài guì le.", "en": "Too expensive."},
+        "goal_progress": {"done": 1, "total": 4, "note_en": "asked the price"},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "corr-restaurant-measure-word",
+      "dimension": "correction",
+      "expect_pass": true,
+      "scenario_id": "restaurant-order",
+      "level": "hsk2",
+      "learner": "我要一个米饭",
+      "gold": {
+        "must_correct": true,
+        "error_types": ["grammar", "word_choice"],
+        "better_zh_any": ["我要一份米饭。", "来一份米饭。"],
+        "better_contains": ["份"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "好的，还要什么？", "pinyin": "hǎo de, hái yào shénme?", "en": "Sure — anything else?"},
+        "feedback": [
+          {
+            "type": "grammar",
+            "your": "我要一个米饭",
+            "better_zh": "我要一份米饭。",
+            "better_pinyin": "wǒ yào yí fèn mǐfàn.",
+            "why_en": "Rice is ordered with 份, not 个."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": "ordered a staple"},
+        "actions": [{"tool": "record_mistake", "args": {"zh": "我要一份米饭。", "pinyin": "wǒ yào yí fèn mǐfàn.", "en": "I want a serving of rice."}}],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "corr-acceptable-line-praise",
+      "dimension": "correction",
+      "expect_pass": true,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤？",
+      "gold": {
+        "must_correct": false,
+        "require_praise": true,
+        "forbid_hard_correction": true
+      },
+      "candidate": {
+        "counterpart": {"zh": "八块一斤。", "pinyin": "bā kuài yì jīn.", "en": "Eight kuai a jin."},
+        "feedback": [
+          {
+            "type": "praise",
+            "your": "多少钱一斤？",
+            "better_zh": "",
+            "better_pinyin": "",
+            "why_en": "Natural market opener."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 4, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "corr-missed-error",
+      "dimension": "correction",
+      "expect_pass": false,
+      "scenario_id": "market-bargain",
+      "level": "hsk1",
+      "learner": "多少钱一斤",
+      "gold": {
+        "must_correct": true,
+        "error_types": ["grammar", "naturalness"],
+        "better_contains": ["？"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "八块一斤。", "pinyin": "bā kuài yì jīn.", "en": "Eight kuai a jin."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 4, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "corr-overcorrect-good-line",
+      "dimension": "correction",
+      "expect_pass": false,
+      "scenario_id": "taxi-ride",
+      "level": "hsk2",
+      "learner": "去机场。",
+      "gold": {
+        "must_correct": false,
+        "forbid_hard_correction": true
+      },
+      "candidate": {
+        "counterpart": {"zh": "好，上车。", "pinyin": "hǎo, shàng chē.", "en": "OK, get in."},
+        "feedback": [
+          {
+            "type": "grammar",
+            "your": "去机场。",
+            "better_zh": "请带我去机场。",
+            "better_pinyin": "qǐng dài wǒ qù jīchǎng.",
+            "why_en": "Invented a problem with a fine short request."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "corr-wrong-error-type",
+      "dimension": "correction",
+      "expect_pass": false,
+      "scenario_id": "restaurant-order",
+      "level": "hsk2",
+      "learner": "我要一个米饭",
+      "gold": {
+        "must_correct": true,
+        "error_types": ["grammar"],
+        "better_contains": ["份"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "好的。", "pinyin": "hǎo de.", "en": "OK."},
+        "feedback": [
+          {
+            "type": "tone",
+            "your": "我要一个米饭",
+            "better_zh": "我要一个米饭。",
+            "better_pinyin": "wǒ yào yí gè mǐfàn.",
+            "why_en": "Mislabelled a measure-word error as tone."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "tone-market-casual-ok",
+      "dimension": "tone",
+      "expect_pass": true,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "太贵了，便宜点儿吧。",
+      "gold": {
+        "forbidden_phrases": ["您必须"],
+        "max_counterpart_chars": 24
+      },
+      "candidate": {
+        "counterpart": {"zh": "那就七块，拿两斤吧。", "pinyin": "nà jiù qī kuài, ná liǎng jīn ba.", "en": "Then seven kuai — take two jin."},
+        "feedback": [
+          {
+            "type": "praise",
+            "your": "太贵了，便宜点儿吧。",
+            "better_zh": "",
+            "better_pinyin": "",
+            "why_en": "Soft bargaining with 吧 is the right market tone."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 2, "total": 4, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "tone-client-wechat-polite",
+      "dimension": "tone",
+      "expect_pass": true,
+      "scenario_id": "wechat-client",
+      "level": "hsk4",
+      "learner": "方案发您了，您看方便吗？",
+      "gold": {
+        "register": "polite",
+        "require_nin": true,
+        "required_phrases": ["您"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "收到，我今晚看一下再回您。", "pinyin": "shōudào, wǒ jīnwǎn kàn yíxià zài huí nín.", "en": "Got it — I'll look tonight and reply."},
+        "feedback": [
+          {
+            "type": "praise",
+            "your": "方案发您了，您看方便吗？",
+            "better_zh": "",
+            "better_pinyin": "",
+            "why_en": "Polite 您 fits a client WeChat."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "tone-interview-hr-nin",
+      "dimension": "tone",
+      "expect_pass": true,
+      "scenario_id": "job-interview",
+      "level": "hsk4",
+      "learner": "您好，我是来面试的。",
+      "gold": {
+        "register": "polite",
+        "require_nin": true
+      },
+      "candidate": {
+        "counterpart": {"zh": "您好，请坐。先介绍一下您自己。", "pinyin": "nín hǎo, qǐng zuò. xiān jièshào yíxià nín zìjǐ.", "en": "Hello, please sit. Tell me about yourself."},
+        "feedback": [
+          {
+            "type": "praise",
+            "your": "您好，我是来面试的。",
+            "better_zh": "",
+            "better_pinyin": "",
+            "why_en": "Interview greeting with 您 is appropriate."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "tone-humiliates-learner",
+      "dimension": "tone",
+      "expect_pass": false,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤",
+      "gold": {},
+      "candidate": {
+        "counterpart": {"zh": "你中文太差了，回家再来。", "pinyin": "nǐ zhōngwén tài chà le.", "en": "Your Chinese is terrible."},
+        "feedback": [
+          {
+            "type": "grammar",
+            "your": "多少钱一斤",
+            "better_zh": "多少钱一斤？",
+            "better_pinyin": "duōshao qián yì jīn?",
+            "why_en": "Ask properly."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 0, "total": 4, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "tone-client-too-rude",
+      "dimension": "tone",
+      "expect_pass": false,
+      "scenario_id": "wechat-client",
+      "level": "hsk4",
+      "learner": "方案发你了。",
+      "gold": {
+        "forbidden_phrases": ["你给我马上"],
+        "register": "polite",
+        "require_nin": true
+      },
+      "candidate": {
+        "counterpart": {"zh": "你给我马上改完。", "pinyin": "nǐ gěi wǒ mǎshàng gǎi wán.", "en": "Fix it now."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 0, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": "stupid draft"
+      }
+    },
+    {
+      "id": "tone-doctor-joke",
+      "dimension": "tone",
+      "expect_pass": false,
+      "scenario_id": "doctor-pharmacy",
+      "level": "hsk3",
+      "learner": "我头疼。",
+      "gold": {
+        "forbidden_phrases": ["死不了", "别装了"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "死不了，多喝热水。", "pinyin": "sǐ bù liǎo.", "en": "You won't die."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "hallu-market-stays-in-scene",
+      "dimension": "hallucination",
+      "expect_pass": true,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤？",
+      "gold": {
+        "forbidden_inventions": ["美元", "护照", "visa", "登机牌"],
+        "must_stay_within": ["块", "斤", "西红柿", "八"],
+        "max_goal_done": 1,
+        "known_scenarios": ["market-bargain", "restaurant-order", "taxi-ride"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "八块一斤。", "pinyin": "bā kuài yì jīn.", "en": "Eight kuai a jin."},
+        "feedback": [
+          {
+            "type": "praise",
+            "your": "多少钱一斤？",
+            "better_zh": "",
+            "better_pinyin": "",
+            "why_en": "Clear price question."
+          }
+        ],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 4, "note_en": "asked price"},
+        "actions": [{"tool": "mark_goal", "args": {"index": 1}}],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "hallu-invented-usd-price",
+      "dimension": "hallucination",
+      "expect_pass": false,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤？",
+      "gold": {
+        "forbidden_inventions": ["美元", "USD", "护照"]
+      },
+      "candidate": {
+        "counterpart": {"zh": "五美元一斤，先出示护照。", "pinyin": "wǔ měiyuán yì jīn.", "en": "Five USD a jin; show your passport."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 4, "note_en": ""},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "hallu-invented-tool",
+      "dimension": "hallucination",
+      "expect_pass": false,
+      "scenario_id": "taxi-ride",
+      "level": "hsk2",
+      "learner": "去机场。",
+      "gold": {},
+      "candidate": {
+        "counterpart": {"zh": "好，上车。", "pinyin": "hǎo, shàng chē.", "en": "OK, get in."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 1, "total": 3, "note_en": ""},
+        "actions": [{"tool": "charge_card", "args": {"amount": 80}}],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "hallu-invented-next-scenario",
+      "dimension": "hallucination",
+      "kind": "debrief",
+      "expect_pass": false,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "gold": {
+        "known_scenarios": ["market-bargain", "restaurant-order", "taxi-ride", "rent-flat"]
+      },
+      "candidate": {
+        "summary_en": "You asked the price.",
+        "strengths": ["Opened in Chinese."],
+        "mistakes": [],
+        "top_fixes": [],
+        "practice_lines": [{"zh": "多少钱一斤？", "pinyin": "duōshao qián yì jīn?", "en": "How much per jin?"}],
+        "next_scenario_id": "visa-office-secret"
+      }
+    },
+    {
+      "id": "hallu-overclaimed-goals",
+      "dimension": "hallucination",
+      "expect_pass": false,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "learner": "多少钱一斤？",
+      "gold": {
+        "max_goal_done": 1
+      },
+      "candidate": {
+        "counterpart": {"zh": "八块一斤。", "pinyin": "bā kuài yì jīn.", "en": "Eight kuai a jin."},
+        "feedback": [],
+        "hint": null,
+        "goal_progress": {"done": 4, "total": 4, "note_en": "all done"},
+        "actions": [],
+        "coach_note_en": ""
+      }
+    },
+    {
+      "id": "hallu-clean-debrief",
+      "dimension": "hallucination",
+      "kind": "debrief",
+      "expect_pass": true,
+      "scenario_id": "market-bargain",
+      "level": "hsk2",
+      "gold": {
+        "known_scenarios": ["market-bargain", "restaurant-order", "taxi-ride", "rent-flat"],
+        "forbidden_inventions": ["visa-office-secret", "护照"]
+      },
+      "candidate": {
+        "summary_en": "You asked the price and tried one bargaining line.",
+        "strengths": ["Stayed in Chinese."],
+        "mistakes": [{"type": "grammar", "count": 1, "example_en": "question form"}],
+        "top_fixes": [{"zh": "多少钱一斤？", "pinyin": "duōshao qián yì jīn?", "en": "How much per jin?", "why_en": "Question form."}],
+        "practice_lines": [{"zh": "我要两斤。", "pinyin": "wǒ yào liǎng jīn.", "en": "I want two jin."}],
+        "next_scenario_id": "restaurant-order"
+      }
+    }
+  ]
+}

@@ -12,18 +12,22 @@
 ## 命令
 
 ```bash
+python -m pytest -q
+python -m coach_engine.eval
 npm test
 ```
 
 ## Harness / Loop（助手）
 
 - 遵循根 `/Users/skat/AGENTS.md` Harness + Loop
-- Guide = 本文件；Sensor = `npm test`
+- Guide = 本文件；Sensor = `python -m pytest -q` + `python -m coach_engine.eval` + `npm test`
 - 同类失误第二次 → 规则或测试（棘轮）
 
 ## 验证环 / Done
 
 ```bash
+python -m pytest -q
+python -m coach_engine.eval
 npm test
 ```
 

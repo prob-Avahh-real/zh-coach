@@ -42,18 +42,22 @@ ZH_COACH_PROVIDER=openai ZH_COACH_BASE_URL=http://localhost:8000/v1 ZH_COACH_MOD
 
 ```
 data/scenarios/*.json        14 个场景（数据驱动：加场景 = 加一个 json 文件）
+data/eval/cases.json         离线对话评测集（纠错 / 语气 / 幻觉）
         │
-   scenario.py   ── 启动时全量校验，坏文件带文件名报错（fail fast）
+   coach_engine/ ── 通用内核：briefing → role-play → 逐句纠错 → SRS
+     ├─ engine.py    阶段机与编排（产品不得复制这份政策）
+     ├─ schema.py    输出规范化；v1 字段 zh/pinyin/en，并带 target/reading/gloss
+     ├─ srs.py       错句卡片的 SM-2 间隔复习
+     ├─ eval.py      离线评测（不调 LLM）
+     └─ speech.py    ASR/TTS 插件口；TTS 对齐 brynn-tts POST /synthesize
         │
-   coach.py      ── 编排：teach → turn* → debrief ／ review
+   zh_coach/     ── 中文产品薄壳
+     ├─ coach.py     把场景库、HSK 表、普通话 prompt 注入内核
      ├─ prompts.py   每个任务一个 prompt + 严格 JSON schema
-     ├─ schema.py    输出规范化：必填缺失→重试，冗余字段→裁剪，计数→钳制
-     ├─ levels.py    HSK1-5 策略表：句长/拼音/翻译/纠错条数/语域教学
-     ├─ tools.py     模型可调用的动作：record_mistake / mark_goal（白名单，无 eval）
-     └─ srs.py       错句卡片的 SM-2 间隔复习
-        │
-   llm.py        唯一网络边界（stdlib urllib，OpenAI 兼容，重试 + 错误分类）
-   store.py      唯一磁盘边界（原子写；state.json + sessions/*.json）
+     ├─ levels.py    HSK1-5 策略表
+     ├─ scenario.py  启动时全量校验
+     ├─ llm.py       LLM 网络边界
+     └─ store.py     磁盘边界
         │
    server.py     stdlib HTTP：JSON API + 静态页面
    cli.py        终端适配器（同一套 Coach 方法，无重复策略）
@@ -78,10 +82,13 @@ web/            移动优先单页：浏览器语音朗读/识别、拼音开关
 ## 测试
 
 ```bash
-.venv/bin/python -m pytest -q     # 65 个纯逻辑 / 编排 / HTTP 测试，无网络
+.venv/bin/python -m pytest -q     # 逻辑 / 编排 / HTTP / 内核 / 评测 / 语音插件，无外网
+.venv/bin/python -m coach_engine.eval   # 离线对话评测集
 npm test                          # 9 个前端视图逻辑测试（node:test）
 .venv/bin/python scripts/live_smoke.py market-bargain hsk2   # 真实 API 端到端（花钱）
 ```
+
+语音插件默认不联网。要对齐后的 brynn-tts 服务时设置 `ZH_COACH_TTS_URL`（或 `BRYNN_TTS_URL`），内核会 `POST /synthesize`。不要把 womenSci、kepu-video、video-audiobook 当作 TTS 后端。
 
 `test_coach.py` 用 FakeLLM 覆盖：teach 建立会话、turn 执行动作（建卡片/标目标）、英文输入提示、连续出错降级、连续正确升级、坏 JSON 修复、放弃时清晰报错、debrief 关闭会话、复习评分与调度。
 

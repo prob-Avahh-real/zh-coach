@@ -11,6 +11,9 @@ import json
 import sys
 import textwrap
 
+from coach_engine.eval import run_eval
+from coach_engine.speech import SpeechError
+
 from .coach import Coach, CoachError
 from .config import Settings
 from .llm import LLMError
@@ -72,12 +75,20 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--host", default="127.0.0.1")
     p.add_argument("--port", type=int, default=8787)
 
+    sub.add_parser("eval", help="run the offline dialogue eval set (no LLM)")
+
+    p = sub.add_parser("speak", help="synthesize a line through the speech plugin")
+    p.add_argument("text")
+    p.add_argument("--out", default="-", help="WAV path, or - for a byte count")
+
     args = parser.parse_args(argv)
 
     if args.command == "doctor":
         return _doctor()
     if args.command == "scenarios":
         return _scenarios(args.kind)
+    if args.command == "eval":
+        return _eval()
     if args.command == "serve":
         from .server import serve
 
@@ -108,6 +119,11 @@ def main(argv: list[str] | None = None) -> int:
             return _review(coach, args.level)
         if args.command == "answer":
             return _answer(coach, args.card_id, args.text)
+        if args.command == "speak":
+            return _speak(coach, args.text, args.out)
+    except SpeechError as exc:
+        print(_c(f"speech error [{exc.kind}]: {exc}", RED), file=sys.stderr)
+        return 5
     except CoachError as exc:
         print(_c(f"error [{exc.kind}]: {exc}", RED), file=sys.stderr)
         if exc.excerpt:
@@ -138,10 +154,39 @@ def _doctor() -> int:
     except ScenarioError as exc:
         print(f"  scenarios    {_c('INVALID', RED)}: {exc}")
         return 1
+    tts = settings.tts_base_url or "(unset — NullSpeechPlugin)"
+    print(f"  tts plugin   {tts}")
     if not settings.api_key:
         print(_c("\nSet ZH_COACH_API_KEY or DEEPSEEK_API_KEY, then retry.", YELLOW))
         return 1
     print(_c("\nready.", GREEN))
+    return 0
+
+
+def _eval() -> int:
+    report = run_eval()
+    print(
+        f"offline eval  cases={report['cases']}  matched={report['matched']}  "
+        f"correction={report['correction_accuracy']:.2f}  "
+        f"tone={report['tone_accuracy']:.2f}  "
+        f"hallucination_detection={report['hallucination_detection']:.2f}"
+    )
+    if report["mismatches"]:
+        for row in report["mismatches"]:
+            print(f"  mismatch {row['id']}: {row['reasons']}")
+        return 1
+    print("all labels matched")
+    return 0
+
+
+def _speak(coach: Coach, text: str, out: str) -> int:
+    audio = coach.speak(text, engine=coach.settings.tts_engine, language="zh")
+    if out == "-":
+        print(f"wav {len(audio.wav)} bytes  {audio.duration_ms} ms  engine={audio.engine}")
+        return 0
+    with open(out, "wb") as handle:
+        handle.write(audio.wav)
+    print(f"wrote {out}  ({len(audio.wav)} bytes)")
     return 0
 
 
